@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة نقطة التعادل الشهرية لمتجرك الإلكتروني — ربحنا</title>
+<meta name="description" content="احسب كم طلبًا يحتاج متجرك شهريًا ويوميًا لتغطية اشتراك سلة أو زد والتطبيقات والرواتب والإيجار، بناءً على صافي ربح الطلب الواحد.">
+<link rel="canonical" href="https://ribhna.vercel.app/break-even/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ربحنا">
+<meta property="og:title" content="حاسبة نقطة التعادل الشهرية لمتجرك الإلكتروني — ربحنا">
+<meta property="og:description" content="احسب كم طلبًا يحتاج متجرك شهريًا ويوميًا لتغطية اشتراك سلة أو زد والتطبيقات والرواتب والإيجار، بناءً على صافي ربح الطلب الواحد.">
+<meta property="og:url" content="https://ribhna.vercel.app/break-even/">
+<meta property="og:image" content="https://ribhna.vercel.app/og-image.png">
+<meta property="og:locale" content="ar_SA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<!-- Google Search Console: الصق وسم التحقق هنا بعد إضافة الموقع -->
+<!-- Google Analytics 4: الصق كود GA4 هنا (لا يوجد معرّف بعد) -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة نقطة التعادل الشهرية", "description": "عدد الطلبات اللازمة لتغطية المصاريف الثابتة", "url": "https://ribhna.vercel.app/break-even/", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "ar-SA", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "SAR"}}</script>
+</head>
+<body data-page="break-even">
+<header class="site-header"><div class="wrap header-in">
+<a class="brand" href="/"><svg class="mark" width="38" height="38" viewBox="0 0 40 40" role="img" aria-label="شعار ربحنا">
+<rect width="40" height="40" rx="9" fill="#0b5d3b"/>
+<rect x="8.5" y="24" width="5.5" height="8" rx="1.4" fill="#ffffff" opacity=".55"/>
+<rect x="16.5" y="19" width="5.5" height="13" rx="1.4" fill="#ffffff" opacity=".8"/>
+<rect x="24.5" y="13" width="5.5" height="19" rx="1.4" fill="#ffffff"/>
+<circle cx="27.2" cy="7.6" r="2.7" fill="#e9c46a"/>
+</svg><span>ربحنا<span class="tag">حاسبات أرباح المتاجر السعودية</span></span></a>
+<button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-label="القائمة">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="main-nav" id="main-nav"><a href="/order-profit/">ربح الطلب</a><a href="/pricing/">التسعير</a><a href="/cod-vs-prepaid/">الدفع عند الاستلام</a><a href="/import-cost/">الاستيراد</a><a href="/break-even/" class=active>نقطة التعادل</a><a href="/faq/">الأسئلة الشائعة</a></nav>
+<a class="header-cta" href="/pro/">ربحنا برو</a>
+</div></header>
+<main>
+
+<section class="wrap page-head"><div class="crumbs"><a href="/">الرئيسية</a> ← حاسبة نقطة التعادل</div>
+<h1>حاسبة نقطة التعادل الشهرية</h1>
+<p class="lead">ربح الطلب الواحد لا يكفي؛ مصاريفك الثابتة تأكل أول طلبات الشهر. أدخل مصاريفك وربحك من الطلب، ونحسب كم طلبًا تحتاج في الشهر واليوم حتى تغطيها وتبدأ الربح فعليًا.</p>
+</section>
+<section class="wrap calc-grid">
+<div class="panel panel-pad">
+<form autocomplete="off">
+<fieldset><legend>مصاريفك الثابتة الشهرية</legend>
+<div class="field"><label for="platform-plan">اشتراك منصة المتجر</label>
+<div class="input-wrap"><select id="platform-plan">
+<option value="0">سلة الأساسية / زد Starter — مجانًا</option>
+<option value="99" selected>سلة بلس / زد Rise — 99 ر.س</option>
+<option value="299">سلة برو / زد Growth — 299 ر.س</option>
+<option value="custom">مبلغ آخر (عدّله بالأسفل)</option>
+</select></div>
+<div class="hint">أسعار سلة وزد المعلنة في ديسمبر 2026 قبل الضريبة.</div></div>
+<div class="fields-2">
+<div class="field"><label for="platform">الاشتراك الشهري</label>
+<div class="input-wrap"><input type="number" id="platform" value="99" min="0" step="1" inputmode="decimal"><span class="suffix">ر.س</span></div></div>
+<div class="field"><label for="apps">التطبيقات والأدوات</label>
+<div class="input-wrap"><input type="number" id="apps" value="150" min="0" step="10" inputmode="decimal"><span class="suffix">ر.س</span></div></div>
+<div class="field"><label for="salaries">الرواتب والمكافآت</label>
+<div class="input-wrap"><input type="number" id="salaries" value="3000" min="0" step="100" inputmode="decimal"><span class="suffix">ر.س</span></div></div>
+<div class="field"><label for="rent">الإيجار والمخزن</label>
+<div class="input-wrap"><input type="number" id="rent" value="0" min="0" step="100" inputmode="decimal"><span class="suffix">ر.س</span></div></div>
+<div class="field"><label for="other-fixed">مصاريف ثابتة أخرى</label>
+<div class="input-wrap"><input type="number" id="other-fixed" value="200" min="0" step="10" inputmode="decimal"><span class="suffix">ر.س</span></div>
+<div class="hint">تصوير، محاسب، إنترنت، اشتراكات…</div></div>
+</div>
+</fieldset>
+<fieldset><legend>طلبك</legend>
+<div class="fields-2">
+<div class="field"><label for="profit-per-order">صافي ربح الطلب الواحد</label>
+<div class="input-wrap"><input type="number" id="profit-per-order" value="50" min="0" step="1" inputmode="decimal"><span class="suffix">ر.س</span></div>
+<div class="hint">بعد كل الخصومات والإعلان. <a href="/order-profit/">احسبه من هنا</a></div></div>
+<div class="field"><label for="aov">متوسط قيمة الطلب</label>
+<div class="input-wrap"><input type="number" id="aov" value="200" min="0" step="1" inputmode="decimal"><span class="suffix">ر.س</span></div></div>
+</div>
+</fieldset>
+</form>
+</div>
+<aside class="panel result-panel"><div class="panel-pad">
+<h2>نقطة تعادلك</h2>
+<div class="result-hero">
+<div class="lbl">تحتاج شهريًا</div>
+<div class="val"><span class="num" id="r-orders">—</span> <small>طلب</small></div>
+<div class="sub" id="r-per-day"></div>
+</div>
+<table class="breakdown">
+<tr><td>إجمالي مصاريفك الثابتة</td><td class="num" id="r-fixed">—</td></tr>
+<tr class="total"><td>المبيعات اللازمة للتعادل</td><td class="num" id="r-revenue">—</td></tr>
+</table>
+<p class="result-note">كل طلب فوق نقطة التعادل ربحه لك بالكامل تقريبًا. وإذا كان الرقم بعيدًا عن مبيعاتك الحالية، فالمشكلة إما في ربح الطلب أو في المصاريف الثابتة — جرّب رفع السعر بـ<a href="/pricing/" style="color:#e9c46a">حاسبة التسعير</a> قبل خفض أي شيء آخر.</p>
+</div></aside>
+</section>
+<section class="wrap prose" style="padding-bottom:20px">
+<h2>كيف تقرأ النتيجة؟</h2>
+<p>نقطة التعادل = مصاريفك الثابتة الشهرية ÷ صافي ربح الطلب الواحد. إذا كانت مصاريفك 3,449 ر.س وربح طلبك 50 ر.س، فتحتاج 69 طلبًا في الشهر — نحو طلبين وثلث يوميًا — قبل أن يبدأ متجرك بتحقيق ربح فعلي. لهذا يخسر متجر يبيع يوميًا وهو يظن نفسه رابحًا: مبيعاته لم تتجاوز نقطة تعادله بعد.</p>
+</section>
+<section class="related wrap"><h2>حاسبات أخرى تهمك</h2>
+<div class="related-grid"><a href="/order-profit/"><b>حاسبة ربح الطلب</b><span>صافي ربح كل طلب بعد الضريبة والشحن والرسوم والمرتجعات.</span></a><a href="/pricing/"><b>حاسبة التسعير</b><span>حدّد الربح الذي تريده، ونحسب لك سعر البيع المناسب.</span></a><a href="/cod-vs-prepaid/"><b>الدفع عند الاستلام أم المسبق؟</b><span>قارن التكلفة الحقيقية مع نسبة الرفض عند الباب.</span></a><a href="/import-cost/"><b>حاسبة تكلفة الاستيراد</b><span>تكلفة المنتج واصلًا لمخزنك من الصين، بالجمارك والضريبة.</span></a></div></section>
+
+</main>
+<footer class="site-footer">
+<div class="wrap footer-grid">
+<div class="footer-brand">
+<a class="brand" href="/"><svg class="mark" width="38" height="38" viewBox="0 0 40 40" role="img" aria-label="شعار ربحنا">
+<rect width="40" height="40" rx="9" fill="#0b5d3b"/>
+<rect x="8.5" y="24" width="5.5" height="8" rx="1.4" fill="#ffffff" opacity=".55"/>
+<rect x="16.5" y="19" width="5.5" height="13" rx="1.4" fill="#ffffff" opacity=".8"/>
+<rect x="24.5" y="13" width="5.5" height="19" rx="1.4" fill="#ffffff"/>
+<circle cx="27.2" cy="7.6" r="2.7" fill="#e9c46a"/>
+</svg><span>ربحنا</span></a>
+<p>أدوات حساب مجانية لأصحاب المتاجر الإلكترونية في السعودية: صافي ربح الطلب، التسعير، تكلفة الاستيراد، ونقطة التعادل — بالأرقام الحقيقية لا بالتخمين.</p>
+</div>
+<div><h4>الحاسبات</h4>
+<a href="/order-profit/">حاسبة ربح الطلب</a>
+<a href="/pricing/">حاسبة التسعير</a>
+<a href="/cod-vs-prepaid/">الدفع عند الاستلام أم المسبق؟</a>
+<a href="/import-cost/">حاسبة تكلفة الاستيراد</a>
+<a href="/break-even/">حاسبة نقطة التعادل</a>
+</div>
+<div><h4>أدلة بالأرقام</h4>
+<a href="/guides/200-riyal-order/">طلب بـ200 ريال: كم يبقى لك؟</a>
+<a href="/guides/tabby-tamara-fees/">رسوم تابي وتمارا الحقيقية</a>
+<a href="/guides/cod-refusal-cost/">كم يكلّفك الرفض عند الباب؟</a>
+</div>
+<div><h4>ربحنا</h4>
+<a href="/pro/">ربحنا برو — قائمة الانتظار</a>
+<a href="/faq/">الأسئلة الشائعة</a>
+<a href="/privacy/">سياسة الخصوصية</a>
+<a href="/disclaimer/">إخلاء المسؤولية</a>
+</div>
+</div>
+<div class="wrap footer-bottom">
+<span>© 2027 ربحنا. جميع الحقوق محفوظة.</span>
+<span>النتائج تقديرية لغرض التخطيط، وليست استشارة محاسبية أو ضريبية.</span>
+</div>
+</footer>
+<script src="/app.js" defer></script>
+</body>
+</html>

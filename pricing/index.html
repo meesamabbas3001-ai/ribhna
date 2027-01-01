@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة التسعير | كم تسعّر منتجك لتحقق ربحك؟ — ربحنا</title>
+<meta name="description" content="حدّد الربح الذي تريده من الطلب واحسب سعر البيع المناسب شاملًا ضريبة القيمة المضافة والشحن ورسوم مدى وتابي وتمارا والمرتجعات والإعلان.">
+<link rel="canonical" href="https://ribhna.vercel.app/pricing/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ربحنا">
+<meta property="og:title" content="حاسبة التسعير | كم تسعّر منتجك لتحقق ربحك؟ — ربحنا">
+<meta property="og:description" content="حدّد الربح الذي تريده من الطلب واحسب سعر البيع المناسب شاملًا ضريبة القيمة المضافة والشحن ورسوم مدى وتابي وتمارا والمرتجعات والإعلان.">
+<meta property="og:url" content="https://ribhna.vercel.app/pricing/">
+<meta property="og:image" content="https://ribhna.vercel.app/og-image.png">
+<meta property="og:locale" content="ar_SA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<!-- Google Search Console: الصق وسم التحقق هنا بعد إضافة الموقع -->
+<!-- Google Analytics 4: الصق كود GA4 هنا (لا يوجد معرّف بعد) -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة التسعير", "description": "سعر البيع المناسب لتحقيق ربح مستهدف بعد كل الخصومات", "url": "https://ribhna.vercel.app/pricing/", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "ar-SA", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "SAR"}}</script>
+</head>
+<body data-page="pricing">
+<header class="site-header"><div class="wrap header-in">
+<a class="brand" href="/"><svg class="mark" width="38" height="38" viewBox="0 0 40 40" role="img" aria-label="شعار ربحنا">
+<rect width="40" height="40" rx="9" fill="#0b5d3b"/>
+<rect x="8.5" y="24" width="5.5" height="8" rx="1.4" fill="#ffffff" opacity=".55"/>
+<rect x="16.5" y="19" width="5.5" height="13" rx="1.4" fill="#ffffff" opacity=".8"/>
+<rect x="24.5" y="13" width="5.5" height="19" rx="1.4" fill="#ffffff"/>
+<circle cx="27.2" cy="7.6" r="2.7" fill="#e9c46a"/>
+</svg><span>ربحنا<span class="tag">حاسبات أرباح المتاجر السعودية</span></span></a>
+<button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-label="القائمة">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="main-nav" id="main-nav"><a href="/order-profit/">ربح الطلب</a><a href="/pricing/" class=active>التسعير</a><a href="/cod-vs-prepaid/">الدفع عند الاستلام</a><a href="/import-cost/">الاستيراد</a><a href="/break-even/">نقطة التعادل</a><a href="/faq/">الأسئلة الشائعة</a></nav>
+<a class="header-cta" href="/pro/">ربحنا برو</a>
+</div></header>
+<main>
+
+<section class="wrap page-head"><div class="crumbs"><a href="/">الرئيسية</a> ← حاسبة التسعير</div>
+<h1>حاسبة التسعير: كم تسعّر منتجك؟</h1>
+<p class="lead">التسعير الصحيح يبدأ من الربح لا من سعر المنافس. أدخل تكلفتك والربح الذي تريده من الطلب، ونحسب لك سعر البيع شاملًا الضريبة الذي يحقق هذا الربح بعد الشحن ورسوم الدفع والمرتجعات والإعلان.</p>
+</section>
+<section class="wrap calc-grid">
+<div class="panel panel-pad">
+<form autocomplete="off">
+<fieldset><legend>هدفك وتكاليفك</legend>
+<div class="fields-2">
+<div class="field"><label for="target-profit">الربح الذي تريده من الطلب</label>
+<div class="input-wrap"><input type="number" id="target-profit" value="50" min="0" step="1" inputmode="decimal"><span class="suffix">ر.س</span></div></div>
+<div class="field"><label for="product-cost">تكلفة المنتج واصلًا للمخزن</label>
+<div class="input-wrap"><input type="number" id="product-cost" value="70" min="0" step="1" inputmode="decimal"><span class="suffix">ر.س</span></div>
+<div class="hint"><a href="/import-cost/">احسب تكلفة الاستيراد من هنا</a></div></div>
+<div class="field"><label for="packaging">التغليف</label>
+<div class="input-wrap"><input type="number" id="packaging" value="5" min="0" step="0.5" inputmode="decimal"><span class="suffix">ر.س</span></div></div>
+<div class="field"><label for="ship-cost">الشحن الذي تتحمله أنت</label>
+<div class="input-wrap"><input type="number" id="ship-cost" value="25" min="0" step="1" inputmode="decimal"><span class="suffix">ر.س</span></div></div>
+<div class="field"><label for="ship-charged">الشحن الذي يدفعه العميل</label>
+<div class="input-wrap"><input type="number" id="ship-charged" value="0" min="0" step="1" inputmode="decimal"><span class="suffix">ر.س</span></div></div>
+<div class="field"><label for="ad-cost">تكلفة الإعلان المتوقعة للطلب</label>
+<div class="input-wrap"><input type="number" id="ad-cost" value="20" min="0" step="1" inputmode="decimal"><span class="suffix">ر.س</span></div></div>
+</div>
+<div class="switch-row"><div class="txt"><b>متجري مسجل في ضريبة القيمة المضافة</b>
+<span>إذا كنت مسجلًا، فضريبة الـ15% المحصلة من العميل ليست من إيرادك، ونفصلها عن السعر.</span></div>
+<label class="switch"><input type="checkbox" id="vat-registered" checked><span class="track"></span></label></div>
+</fieldset>
+<fieldset><legend>رسوم الدفع والمرتجعات</legend>
+<div class="field"><label for="pay-method">طريقة الدفع</label>
+<div class="input-wrap"><select id="pay-method">
+<option value="mada" selected>مدى</option>
+<option value="visa">فيزا / ماستركارد</option>
+<option value="applepay">Apple Pay</option>
+<option value="tabby">تابي (تقسيط)</option>
+<option value="tamara">تمارا (تقسيط)</option>
+<option value="cod">الدفع عند الاستلام</option>
+</select></div>
+<div class="hint">تتعبأ الرسوم تلقائيًا حسب الطريقة، وتقدر تعدّلها يدويًا.</div></div>
+<div class="fields-2">
+<div class="field"><label for="fee-pct">رسوم الدفع — نسبة</label>
+<div class="input-wrap"><input type="number" id="fee-pct" value="1" min="0" step="0.1" inputmode="decimal"><span class="suffix">%</span></div></div>
+<div class="field"><label for="fee-fixed">رسوم الدفع — مبلغ ثابت</label>
+<div class="input-wrap"><input type="number" id="fee-fixed" value="1" min="0" step="0.5" inputmode="decimal"><span class="suffix">ر.س</span></div></div>
+</div>
+<div class="switch-row"><div class="txt"><b>إضافة ضريبة 15% على رسوم الدفع</b>
+<span>رسوم بوابات الدفع والتقسيط تُحتسب قبل الضريبة غالبًا، فتضاف عليها 15%.</span></div>
+<label class="switch"><input type="checkbox" id="fee-vat" checked><span class="track"></span></label></div>
+<div class="fields-2">
+<div class="field"><label for="returns-rate">نسبة المرتجعات</label>
+<div class="input-wrap"><input type="number" id="returns-rate" value="5" min="0" max="100" step="0.5" inputmode="decimal"><span class="suffix">%</span></div></div>
+<div class="field"><label for="return-cost">تكلفة الطلب المرتجع الواحد</label>
+<div class="input-wrap"><input type="number" id="return-cost" value="25" min="0" step="1" inputmode="decimal"><span class="suffix">ر.س</span></div></div>
+</div>
+</fieldset>
+<div class="fee-note"><strong>ملاحظة عن الرسوم:</strong> القيم الافتراضية محدّثة في يناير 2027 —
+مدى 1% + 1 ر.س وفيزا/ماستركارد وApple Pay ‏2.2% + 1 ر.س (أسعار سلة المعلنة)،
+وتابي نحو 4% وتمارا نحو 5% (نسب متداولة بين التجار، لا تنشرها الشركتان رسميًا).
+كل الحقول قابلة للتعديل: أدخل نسبتك من عقدك أو لوحة تحكم منصتك، فالرسوم تتغير.</div>
+</form>
+</div>
+<aside class="panel result-panel"><div class="panel-pad">
+<h2>سعر البيع المناسب</h2>
+<div class="result-hero">
+<div class="lbl">سعّر منتجك بـ</div>
+<div class="val"><span class="num" id="r-price">—</span> <small>ر.س</small></div>
+<div class="sub" id="r-exact"></div>
+</div>
+<table class="breakdown">
+<tr><td>تكاليفك (منتج، تغليف، شحن، مرتجعات، إعلان)</td><td class="num" id="r-costs">—</td></tr>
+<tr><td>رسوم الدفع مع ضريبتها</td><td class="num" id="r-fee">—</td></tr>
+<tr><td>ربحك المستهدف</td><td class="num" id="r-target">—</td></tr>
+<tr class="total"><td>سعر البيع شامل الضريبة</td><td class="num" id="r-check">—</td></tr>
+</table>
+<p class="result-note">جرّب تغيير طريقة الدفع إلى تابي أو تمارا وسترى السعر يرتفع: رسوم التقسيط أعلى، وإذا لم ترفع سعرك فالفرق يخرج من ربحك. <a href="/guides/tabby-tamara-fees/" style="color:#e9c46a">كم تأخذ تابي وتمارا فعلًا؟</a></p>
+</div></aside>
+</section>
+<section class="wrap prose" style="padding-bottom:20px">
+<h2>لماذا التسعير بالعكس أدق؟</h2>
+<p>لأن رسوم الدفع نسبة من السعر نفسه: كلما رفعت السعر ارتفعت الرسوم. الحاسبة تحل المعادلة كاملة بدل التخمين، وتضيف ضريبة القيمة المضافة فوق السعر إذا كنت مسجلًا فيها، وضريبة رسوم الدفع، واحتياطي المرتجعات، وتكلفة الإعلان المتوقعة. النتيجة سعر يحقق ربحك المستهدف فعلًا، لا سعرًا يبدو مربحًا ثم تذوب أرباحه في الخصومات.</p>
+<p>إذا بدا السعر الناتج أعلى من السوق، فالمشكلة غالبًا في التكلفة أو الإعلان لا في الحسبة: راجع تكلفة الاستيراد، أو تفاوض على الشحن، أو اخفض تكلفة الاستحواذ قبل أن تخفض ربحك.</p>
+</section>
+<section class="related wrap"><h2>حاسبات أخرى تهمك</h2>
+<div class="related-grid"><a href="/order-profit/"><b>حاسبة ربح الطلب</b><span>صافي ربح كل طلب بعد الضريبة والشحن والرسوم والمرتجعات.</span></a><a href="/cod-vs-prepaid/"><b>الدفع عند الاستلام أم المسبق؟</b><span>قارن التكلفة الحقيقية مع نسبة الرفض عند الباب.</span></a><a href="/import-cost/"><b>حاسبة تكلفة الاستيراد</b><span>تكلفة المنتج واصلًا لمخزنك من الصين، بالجمارك والضريبة.</span></a><a href="/break-even/"><b>حاسبة نقطة التعادل</b><span>كم طلبًا تحتاج شهريًا لتغطية مصاريفك الثابتة؟</span></a></div></section>
+
+</main>
+<footer class="site-footer">
+<div class="wrap footer-grid">
+<div class="footer-brand">
+<a class="brand" href="/"><svg class="mark" width="38" height="38" viewBox="0 0 40 40" role="img" aria-label="شعار ربحنا">
+<rect width="40" height="40" rx="9" fill="#0b5d3b"/>
+<rect x="8.5" y="24" width="5.5" height="8" rx="1.4" fill="#ffffff" opacity=".55"/>
+<rect x="16.5" y="19" width="5.5" height="13" rx="1.4" fill="#ffffff" opacity=".8"/>
+<rect x="24.5" y="13" width="5.5" height="19" rx="1.4" fill="#ffffff"/>
+<circle cx="27.2" cy="7.6" r="2.7" fill="#e9c46a"/>
+</svg><span>ربحنا</span></a>
+<p>أدوات حساب مجانية لأصحاب المتاجر الإلكترونية في السعودية: صافي ربح الطلب، التسعير، تكلفة الاستيراد، ونقطة التعادل — بالأرقام الحقيقية لا بالتخمين.</p>
+</div>
+<div><h4>الحاسبات</h4>
+<a href="/order-profit/">حاسبة ربح الطلب</a>
+<a href="/pricing/">حاسبة التسعير</a>
+<a href="/cod-vs-prepaid/">الدفع عند الاستلام أم المسبق؟</a>
+<a href="/import-cost/">حاسبة تكلفة الاستيراد</a>
+<a href="/break-even/">حاسبة نقطة التعادل</a>
+</div>
+<div><h4>أدلة بالأرقام</h4>
+<a href="/guides/200-riyal-order/">طلب بـ200 ريال: كم يبقى لك؟</a>
+<a href="/guides/tabby-tamara-fees/">رسوم تابي وتمارا الحقيقية</a>
+<a href="/guides/cod-refusal-cost/">كم يكلّفك الرفض عند الباب؟</a>
+</div>
+<div><h4>ربحنا</h4>
+<a href="/pro/">ربحنا برو — قائمة الانتظار</a>
+<a href="/faq/">الأسئلة الشائعة</a>
+<a href="/privacy/">سياسة الخصوصية</a>
+<a href="/disclaimer/">إخلاء المسؤولية</a>
+</div>
+</div>
+<div class="wrap footer-bottom">
+<span>© 2027 ربحنا. جميع الحقوق محفوظة.</span>
+<span>النتائج تقديرية لغرض التخطيط، وليست استشارة محاسبية أو ضريبية.</span>
+</div>
+</footer>
+<script src="/app.js" defer></script>
+</body>
+</html>
